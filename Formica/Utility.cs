@@ -8,8 +8,6 @@ namespace Formica
     /// Classe per la gestione delle varie operazioni
     /// </summary>
     /// 
-
-
     public static class Utility
     {
 
