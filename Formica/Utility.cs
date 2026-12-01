@@ -20,6 +20,7 @@ namespace Formica
         public const string TitoloFinestra = "Formica - Programma gratuito per la gestione delle attività";
         const string titolo = "Formica";
 
+        //Percorso e nome del database che andrà copiato nella cartella local dell'utente
         public static string PercorsoDatabase { get; set; } = "";
 
         public const string Modifica = "Modifica effettuata con successo. ";
