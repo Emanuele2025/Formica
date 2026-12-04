@@ -142,6 +142,7 @@
             // 
             // MniModifica
             // 
+            MniModifica.Image = Properties.Resources.modifica_uxwing;
             MniModifica.Name = "MniModifica";
             MniModifica.Size = new Size(121, 22);
             MniModifica.Text = "Modifica";
@@ -149,6 +150,7 @@
             // 
             // MniElimina
             // 
+            MniElimina.Image = Properties.Resources.elimina;
             MniElimina.Name = "MniElimina";
             MniElimina.Size = new Size(121, 22);
             MniElimina.Text = "Elimina";
