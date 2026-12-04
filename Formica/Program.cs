@@ -11,6 +11,9 @@ namespace Formica
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+
+
+            //Gestione del database nella cartella utente
             string dataDir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"Formica");
             Directory.CreateDirectory(dataDir);
 
