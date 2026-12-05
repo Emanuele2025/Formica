@@ -4,7 +4,6 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
-using System.Text;
 using System.Windows.Forms;
 
 namespace Formica
@@ -12,8 +11,8 @@ namespace Formica
     public partial class FrmCredenziali : Form
     {
 
-        AppDbContext contesto = new AppDbContext();
-
+       // AppDbContext contesto = new AppDbContext();
+        private readonly AppDbContext contesto = new AppDbContext();
         public FrmCredenziali()
         {
             InitializeComponent();
@@ -297,5 +296,6 @@ namespace Formica
                 Utility.MessaggioErrore(Utility.Errore + ex.Message);
             }
         }
+        
     }
 }
