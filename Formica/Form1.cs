@@ -31,7 +31,7 @@ namespace Formica
                 //TODO: Future modifiche, esportare in Excel
                 //TODO: In home page visualizzare le varie attività divisi per categoria
                 //TODO: in futuro fare un indicatore a forma cilindrica, che viene riempito di un colore in base alle attiità completate
-
+                //TODO: In futuro fare la splash screen 
                 VerificaAttivita();
                 CaricaAgende();
                 timer1.Start();

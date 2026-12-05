@@ -184,19 +184,21 @@
             // 
             CmsMenu.Items.AddRange(new ToolStripItem[] { mniElimina, MniModifica });
             CmsMenu.Name = "cmsMenu";
-            CmsMenu.Size = new Size(122, 48);
+            CmsMenu.Size = new Size(181, 70);
             // 
             // mniElimina
             // 
+            mniElimina.Image = Properties.Resources.elimina;
             mniElimina.Name = "mniElimina";
-            mniElimina.Size = new Size(121, 22);
+            mniElimina.Size = new Size(180, 22);
             mniElimina.Text = "Elimina";
             mniElimina.Click += mniElimina_Click;
             // 
             // MniModifica
             // 
+            MniModifica.Image = Properties.Resources.modifica_uxwing;
             MniModifica.Name = "MniModifica";
-            MniModifica.Size = new Size(121, 22);
+            MniModifica.Size = new Size(180, 22);
             MniModifica.Text = "Modifica";
             MniModifica.Click += MniModifica_Click;
             // 
