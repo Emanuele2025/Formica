@@ -156,16 +156,20 @@
             // 
             // MniModifica
             // 
+            MniModifica.Image = Properties.Resources.modifica_uxwing;
             MniModifica.Name = "MniModifica";
             MniModifica.Size = new Size(121, 22);
             MniModifica.Text = "Modifica";
+            MniModifica.ToolTipText = "Modifica la riga selezionata";
             MniModifica.Click += MniModifica_Click;
             // 
             // MniElimina
             // 
+            MniElimina.Image = Properties.Resources.elimina;
             MniElimina.Name = "MniElimina";
             MniElimina.Size = new Size(121, 22);
             MniElimina.Text = "Elimina";
+            MniElimina.ToolTipText = "Elimina la riga selezionata";
             MniElimina.Click += MniElimina_Click;
             // 
             // DtgDatiAttivita

@@ -346,10 +346,7 @@ namespace Formica
             }
         }
 
-        private void DtgDatiAttivita_CellDoubleClick(object sender, DataGridViewCellEventArgs e)
-        {
-
-        }
+       
 
         private void DtgDatiAttivita_CellMouseDown(object sender, DataGridViewCellMouseEventArgs e)
         {
