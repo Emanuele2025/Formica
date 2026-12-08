@@ -82,10 +82,7 @@ namespace Formica
 
                     DtgDatiAttivita.DataSource = lista;
                 }
-
-
-              //  var attivita = contesto.Attivita.LeftJoin(contesto.Progettis)
-             //   DtgDatiAttivita.DataSource = contesto.Attivita .ToList();
+ 
 
                 TxtDescrizione.Text = "";
                 TxtNomeAttivita.Text = "";

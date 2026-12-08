@@ -123,6 +123,16 @@ namespace Formica.Properties {
         /// <summary>
         ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap inserisci {
+            get {
+                object obj = ResourceManager.GetObject("inserisci", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap modifica_uxwing {
             get {
                 object obj = ResourceManager.GetObject("modifica_uxwing", resourceCulture);
