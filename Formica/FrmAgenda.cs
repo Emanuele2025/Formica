@@ -102,17 +102,13 @@ namespace Formica
 
 
                 };
-                //using var context = new AppDbContext();
-                //context.Agenda.Add(agenda);
-                //context.SaveChanges();
-
-
+               
                  contesto.Agenda.Add(agenda);
                  contesto.SaveChanges();
                 if(frmPrincipale!= null)
                     frmPrincipale.CaricaAgende();
                 CaricaDati();
-                //TODO: Fare in modo che aggiornata anche la lista per la form1.  CaricaAgende
+                
                 
 
             }
