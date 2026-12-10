@@ -251,11 +251,14 @@
             // BtnInserisci
             // 
             BtnInserisci.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            BtnInserisci.Image = Properties.Resources.inserisci;
+            BtnInserisci.ImageAlign = ContentAlignment.MiddleLeft;
             BtnInserisci.Location = new Point(21, 677);
             BtnInserisci.Name = "BtnInserisci";
             BtnInserisci.Size = new Size(75, 23);
             BtnInserisci.TabIndex = 22;
             BtnInserisci.Text = "Inserisci";
+            BtnInserisci.TextAlign = ContentAlignment.MiddleRight;
             BtnInserisci.UseVisualStyleBackColor = true;
             BtnInserisci.Click += BtnInserisci_Click;
             // 
