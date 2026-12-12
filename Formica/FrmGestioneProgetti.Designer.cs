@@ -150,30 +150,35 @@
             // 
             CmsMenu.Items.AddRange(new ToolStripItem[] { mniModifica, mniElimina });
             CmsMenu.Name = "contextMenuStrip1";
-            CmsMenu.Size = new Size(122, 48);
+            CmsMenu.Size = new Size(181, 70);
             // 
             // mniModifica
             // 
+            mniModifica.Image = Properties.Resources.modifica_uxwing;
             mniModifica.Name = "mniModifica";
-            mniModifica.Size = new Size(121, 22);
+            mniModifica.Size = new Size(180, 22);
             mniModifica.Text = "Modifica";
             mniModifica.Click += mniModifica_Click;
             // 
             // mniElimina
             // 
+            mniElimina.Image = Properties.Resources.elimina;
             mniElimina.Name = "mniElimina";
-            mniElimina.Size = new Size(121, 22);
+            mniElimina.Size = new Size(180, 22);
             mniElimina.Text = "Elimina";
             mniElimina.Click += mniElimina_Click;
             // 
             // BtnInserisci
             // 
             BtnInserisci.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            BtnInserisci.Image = Properties.Resources.inserisci;
+            BtnInserisci.ImageAlign = ContentAlignment.MiddleLeft;
             BtnInserisci.Location = new Point(12, 654);
             BtnInserisci.Name = "BtnInserisci";
             BtnInserisci.Size = new Size(75, 23);
             BtnInserisci.TabIndex = 7;
             BtnInserisci.Text = "Inserisci";
+            BtnInserisci.TextAlign = ContentAlignment.MiddleRight;
             BtnInserisci.UseVisualStyleBackColor = true;
             BtnInserisci.Click += BtnInserisci_Click;
             // 
