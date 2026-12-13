@@ -185,7 +185,7 @@ namespace Formica
                 {
                     contesto.StatoLavoraziones.Remove(record);
                     if (contesto.SaveChanges() > 0)
-                        Utility.MessaggioInfo("Record cancellato con successo. ");
+                        Utility.MessaggioInfo(Utility.Cancellazione  );
 
 
                     CaricaDati();

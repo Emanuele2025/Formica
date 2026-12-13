@@ -37,6 +37,9 @@
             TxtDescrizione = new TextBox();
             label3 = new Label();
             dtgDatiStato = new DataGridView();
+            IdStato = new DataGridViewTextBoxColumn();
+            Stato = new DataGridViewTextBoxColumn();
+            Descrizione = new DataGridViewTextBoxColumn();
             BtnAnnulla = new Button();
             BtnSalva = new Button();
             BtnInserisci = new Button();
@@ -45,9 +48,6 @@
             CmsMenu = new ContextMenuStrip(components);
             MniModifica = new ToolStripMenuItem();
             MniElimina = new ToolStripMenuItem();
-            IdStato = new DataGridViewTextBoxColumn();
-            Stato = new DataGridViewTextBoxColumn();
-            Descrizione = new DataGridViewTextBoxColumn();
             tabControl1.SuspendLayout();
             tbpStato.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dtgDatiStato).BeginInit();
@@ -140,13 +140,39 @@
             dtgDatiStato.TabIndex = 6;
             dtgDatiStato.CellMouseDown += dtgDatiStato_CellMouseDown;
             // 
+            // IdStato
+            // 
+            IdStato.DataPropertyName = "IdStato";
+            IdStato.HeaderText = "IdStato";
+            IdStato.Name = "IdStato";
+            IdStato.Visible = false;
+            // 
+            // Stato
+            // 
+            Stato.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            Stato.DataPropertyName = "Stato";
+            Stato.HeaderText = "Stato";
+            Stato.Name = "Stato";
+            Stato.Width = 200;
+            // 
+            // Descrizione
+            // 
+            Descrizione.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            Descrizione.DataPropertyName = "Descrizione";
+            Descrizione.HeaderText = "Descrizione";
+            Descrizione.Name = "Descrizione";
+            Descrizione.Width = 200;
+            // 
             // BtnAnnulla
             // 
+            BtnAnnulla.Image = Properties.Resources.Annulla;
+            BtnAnnulla.ImageAlign = ContentAlignment.MiddleLeft;
             BtnAnnulla.Location = new Point(174, 411);
             BtnAnnulla.Name = "BtnAnnulla";
             BtnAnnulla.Size = new Size(75, 23);
             BtnAnnulla.TabIndex = 4;
             BtnAnnulla.Text = "Annulla";
+            BtnAnnulla.TextAlign = ContentAlignment.MiddleRight;
             BtnAnnulla.UseVisualStyleBackColor = true;
             BtnAnnulla.Click += BtnAnnulla_Click;
             // 
@@ -215,29 +241,6 @@
             MniElimina.Size = new Size(121, 22);
             MniElimina.Text = "Elimina";
             MniElimina.Click += MniElimina_Click;
-            // 
-            // IdStato
-            // 
-            IdStato.DataPropertyName = "IdStato";
-            IdStato.HeaderText = "IdStato";
-            IdStato.Name = "IdStato";
-            IdStato.Visible = false;
-            // 
-            // Stato
-            // 
-            Stato.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            Stato.DataPropertyName = "Stato";
-            Stato.HeaderText = "Stato";
-            Stato.Name = "Stato";
-            Stato.Width = 200;
-            // 
-            // Descrizione
-            // 
-            Descrizione.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            Descrizione.DataPropertyName = "Descrizione";
-            Descrizione.HeaderText = "Descrizione";
-            Descrizione.Name = "Descrizione";
-            Descrizione.Width = 200;
             // 
             // FrmOpzioni
             // 
