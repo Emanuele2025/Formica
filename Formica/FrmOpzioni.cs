@@ -130,7 +130,8 @@ namespace Formica
             {
                 if (TxtStato.Text.Trim() == "")
                 {
-                    MessageBox.Show("Campo stato vuoto, inserire del testo.");
+                    Utility.MessaggioInfo("Il campo Stato è obbligatorio");
+                     
                     return;
                 }
 

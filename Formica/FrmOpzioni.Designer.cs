@@ -37,9 +37,6 @@
             TxtDescrizione = new TextBox();
             label3 = new Label();
             dtgDatiStato = new DataGridView();
-            IdStato = new DataGridViewTextBoxColumn();
-            Stato = new DataGridViewTextBoxColumn();
-            Descrizione = new DataGridViewTextBoxColumn();
             BtnAnnulla = new Button();
             BtnSalva = new Button();
             BtnInserisci = new Button();
@@ -48,6 +45,9 @@
             CmsMenu = new ContextMenuStrip(components);
             MniModifica = new ToolStripMenuItem();
             MniElimina = new ToolStripMenuItem();
+            IdStato = new DataGridViewTextBoxColumn();
+            Stato = new DataGridViewTextBoxColumn();
+            Descrizione = new DataGridViewTextBoxColumn();
             tabControl1.SuspendLayout();
             tbpStato.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dtgDatiStato).BeginInit();
@@ -140,29 +140,6 @@
             dtgDatiStato.TabIndex = 6;
             dtgDatiStato.CellMouseDown += dtgDatiStato_CellMouseDown;
             // 
-            // IdStato
-            // 
-            IdStato.DataPropertyName = "IdStato";
-            IdStato.HeaderText = "IdStato";
-            IdStato.Name = "IdStato";
-            IdStato.Visible = false;
-            // 
-            // Stato
-            // 
-            Stato.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            Stato.DataPropertyName = "Descrizione";
-            Stato.HeaderText = "Stato";
-            Stato.Name = "Stato";
-            Stato.Width = 200;
-            // 
-            // Descrizione
-            // 
-            Descrizione.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            Descrizione.DataPropertyName = "Descrizione";
-            Descrizione.HeaderText = "Descrizione";
-            Descrizione.Name = "Descrizione";
-            Descrizione.Width = 200;
-            // 
             // BtnAnnulla
             // 
             BtnAnnulla.Location = new Point(174, 411);
@@ -175,6 +152,8 @@
             // 
             // BtnSalva
             // 
+            BtnSalva.Image = Properties.Resources.Salva;
+            BtnSalva.ImageAlign = ContentAlignment.MiddleLeft;
             BtnSalva.Location = new Point(93, 411);
             BtnSalva.Name = "BtnSalva";
             BtnSalva.Size = new Size(75, 23);
@@ -219,13 +198,13 @@
             // 
             CmsMenu.Items.AddRange(new ToolStripItem[] { MniModifica, MniElimina });
             CmsMenu.Name = "CmsMenu";
-            CmsMenu.Size = new Size(181, 70);
+            CmsMenu.Size = new Size(122, 48);
             // 
             // MniModifica
             // 
             MniModifica.Image = Properties.Resources.modifica_uxwing;
             MniModifica.Name = "MniModifica";
-            MniModifica.Size = new Size(180, 22);
+            MniModifica.Size = new Size(121, 22);
             MniModifica.Text = "Modifica";
             MniModifica.Click += MniModifica_Click;
             // 
@@ -233,9 +212,32 @@
             // 
             MniElimina.Image = Properties.Resources.elimina;
             MniElimina.Name = "MniElimina";
-            MniElimina.Size = new Size(180, 22);
+            MniElimina.Size = new Size(121, 22);
             MniElimina.Text = "Elimina";
             MniElimina.Click += MniElimina_Click;
+            // 
+            // IdStato
+            // 
+            IdStato.DataPropertyName = "IdStato";
+            IdStato.HeaderText = "IdStato";
+            IdStato.Name = "IdStato";
+            IdStato.Visible = false;
+            // 
+            // Stato
+            // 
+            Stato.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            Stato.DataPropertyName = "Stato";
+            Stato.HeaderText = "Stato";
+            Stato.Name = "Stato";
+            Stato.Width = 200;
+            // 
+            // Descrizione
+            // 
+            Descrizione.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            Descrizione.DataPropertyName = "Descrizione";
+            Descrizione.HeaderText = "Descrizione";
+            Descrizione.Name = "Descrizione";
+            Descrizione.Width = 200;
             // 
             // FrmOpzioni
             // 
