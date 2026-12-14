@@ -198,7 +198,8 @@ namespace Formica
         {
             if (dtgDatiProgetti.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Selezionare una riga");
+                Utility.MessaggioInfo("Selezionare una riga");
+                
                 return;
             }
             idSelezionato = Convert.ToInt32(dtgDatiProgetti.SelectedRows[0].Cells["IdProgetto"].Value);

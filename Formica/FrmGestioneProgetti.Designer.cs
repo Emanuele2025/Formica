@@ -150,13 +150,13 @@
             // 
             CmsMenu.Items.AddRange(new ToolStripItem[] { mniModifica, mniElimina });
             CmsMenu.Name = "contextMenuStrip1";
-            CmsMenu.Size = new Size(181, 70);
+            CmsMenu.Size = new Size(122, 48);
             // 
             // mniModifica
             // 
             mniModifica.Image = Properties.Resources.modifica_uxwing;
             mniModifica.Name = "mniModifica";
-            mniModifica.Size = new Size(180, 22);
+            mniModifica.Size = new Size(121, 22);
             mniModifica.Text = "Modifica";
             mniModifica.Click += mniModifica_Click;
             // 
@@ -164,7 +164,7 @@
             // 
             mniElimina.Image = Properties.Resources.elimina;
             mniElimina.Name = "mniElimina";
-            mniElimina.Size = new Size(180, 22);
+            mniElimina.Size = new Size(121, 22);
             mniElimina.Text = "Elimina";
             mniElimina.Click += mniElimina_Click;
             // 
@@ -298,11 +298,14 @@
             // BtnAnnulla
             // 
             BtnAnnulla.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            BtnAnnulla.Location = new Point(107, 654);
+            BtnAnnulla.Image = Properties.Resources.Annulla;
+            BtnAnnulla.ImageAlign = ContentAlignment.MiddleLeft;
+            BtnAnnulla.Location = new Point(174, 654);
             BtnAnnulla.Name = "BtnAnnulla";
             BtnAnnulla.Size = new Size(75, 23);
             BtnAnnulla.TabIndex = 8;
             BtnAnnulla.Text = "Annulla";
+            BtnAnnulla.TextAlign = ContentAlignment.MiddleRight;
             BtnAnnulla.UseVisualStyleBackColor = true;
             BtnAnnulla.Visible = false;
             BtnAnnulla.Click += BtnAnnulla_Click;
@@ -310,7 +313,9 @@
             // BtnSalva
             // 
             BtnSalva.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            BtnSalva.Location = new Point(197, 654);
+            BtnSalva.Image = Properties.Resources.Salva;
+            BtnSalva.ImageAlign = ContentAlignment.MiddleLeft;
+            BtnSalva.Location = new Point(93, 654);
             BtnSalva.Name = "BtnSalva";
             BtnSalva.Size = new Size(75, 23);
             BtnSalva.TabIndex = 9;
