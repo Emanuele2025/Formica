@@ -272,7 +272,8 @@ namespace Formica
 
                 if (DtgDatiAttivita.SelectedRows.Count == 0)
                 {
-                    MessageBox.Show("Selezionare una riga");
+                    Utility.MessaggioInfo("Selezionare una riga");
+                    
                     return;
                 }
 
