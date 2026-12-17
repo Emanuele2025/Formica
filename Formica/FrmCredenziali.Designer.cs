@@ -293,13 +293,13 @@
             // 
             CmsMenu.Items.AddRange(new ToolStripItem[] { MniModifica, MniElimina, MniCopiaPassword, MniCopiaRiga });
             CmsMenu.Name = "CmsMenu";
-            CmsMenu.Size = new Size(159, 92);
+            CmsMenu.Size = new Size(181, 114);
             // 
             // MniModifica
             // 
             MniModifica.Image = Properties.Resources.modifica_uxwing;
             MniModifica.Name = "MniModifica";
-            MniModifica.Size = new Size(158, 22);
+            MniModifica.Size = new Size(180, 22);
             MniModifica.Text = "Modifica";
             MniModifica.Click += MniModifica_Click;
             // 
@@ -307,21 +307,22 @@
             // 
             MniElimina.Image = Properties.Resources.elimina;
             MniElimina.Name = "MniElimina";
-            MniElimina.Size = new Size(158, 22);
+            MniElimina.Size = new Size(180, 22);
             MniElimina.Text = "Elimina";
             MniElimina.Click += MniElimina_Click;
             // 
             // MniCopiaPassword
             // 
             MniCopiaPassword.Name = "MniCopiaPassword";
-            MniCopiaPassword.Size = new Size(158, 22);
+            MniCopiaPassword.Size = new Size(180, 22);
             MniCopiaPassword.Text = "Copia Password";
             MniCopiaPassword.Click += MniCopiaPassword_Click;
             // 
             // MniCopiaRiga
             // 
+            MniCopiaRiga.Image = Properties.Resources.copia;
             MniCopiaRiga.Name = "MniCopiaRiga";
-            MniCopiaRiga.Size = new Size(158, 22);
+            MniCopiaRiga.Size = new Size(180, 22);
             MniCopiaRiga.Text = "Copia Riga";
             MniCopiaRiga.Click += MniCopiaRiga_Click;
             // 
