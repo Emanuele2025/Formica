@@ -151,6 +151,7 @@
             // 
             // MniCredenziali
             // 
+            MniCredenziali.Image = Properties.Resources.Credenziali;
             MniCredenziali.Name = "MniCredenziali";
             MniCredenziali.Size = new Size(180, 22);
             MniCredenziali.Text = "Credenziali...";

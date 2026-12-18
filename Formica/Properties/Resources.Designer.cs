@@ -103,6 +103,16 @@ namespace Formica.Properties {
         /// <summary>
         ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Credenziali {
+            get {
+                object obj = ResourceManager.GetObject("Credenziali", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap elimina {
             get {
                 object obj = ResourceManager.GetObject("elimina", resourceCulture);
