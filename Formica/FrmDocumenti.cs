@@ -183,7 +183,7 @@ namespace Formica
 
                 if (TxtTitolo.Text.Trim() == "" || TxtPercorsoFile.Text.Trim() == "")
                 {
-                    Utility.MessaggioInfo("I Campi titolo e percorso file sono obbligatori.");
+                    Utility.MessaggioInfo("I Campi titolo e percorso del file sono obbligatori.");
                     return;
                 }
                 int idDocumento = Convert.ToInt32(dtgDatiDocumenti.SelectedRows[0].Cells["IdDocumento"].Value);
@@ -340,7 +340,7 @@ namespace Formica
                         if (salvaFile.ShowDialog() ==  DialogResult.OK)
                         {
                             
-                                byte[] fileBytes = (byte[])dtgDatiDocumenti.Rows[e.RowIndex]?.Cells["FileProgetto"]?.Value;
+                                byte[]? fileBytes = dtgDatiDocumenti.Rows[e.RowIndex]?.Cells["FileProgetto"]?.Value as byte[];
                                 if (fileBytes != null)
                                     File.WriteAllBytes(salvaFile.FileName, fileBytes);
 

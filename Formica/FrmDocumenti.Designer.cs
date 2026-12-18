@@ -159,7 +159,9 @@
             // BtnSalva
             // 
             BtnSalva.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            BtnSalva.Location = new Point(208, 604);
+            BtnSalva.Image = Properties.Resources.Salva;
+            BtnSalva.ImageAlign = ContentAlignment.MiddleLeft;
+            BtnSalva.Location = new Point(93, 604);
             BtnSalva.Name = "BtnSalva";
             BtnSalva.Size = new Size(75, 23);
             BtnSalva.TabIndex = 7;
@@ -171,11 +173,14 @@
             // BtnAnnulla
             // 
             BtnAnnulla.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            BtnAnnulla.Location = new Point(118, 604);
+            BtnAnnulla.Image = Properties.Resources.Annulla;
+            BtnAnnulla.ImageAlign = ContentAlignment.MiddleLeft;
+            BtnAnnulla.Location = new Point(174, 604);
             BtnAnnulla.Name = "BtnAnnulla";
             BtnAnnulla.Size = new Size(75, 23);
             BtnAnnulla.TabIndex = 6;
             BtnAnnulla.Text = "Annulla";
+            BtnAnnulla.TextAlign = ContentAlignment.MiddleRight;
             BtnAnnulla.UseVisualStyleBackColor = true;
             BtnAnnulla.Visible = false;
             BtnAnnulla.Click += BtnAnnulla_Click;
