@@ -252,7 +252,8 @@ namespace Formica
             {
                 if (TxtNote.Text.Trim() == "")
                 {
-                    MessageBox.Show("Campo note vuoto, inserire del testo.");
+                    Utility.MessaggioInfo("Il campo Note è obbligatorio.");
+                     
                     return;
 
                 }
